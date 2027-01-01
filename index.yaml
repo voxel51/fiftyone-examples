@@ -110,6 +110,9 @@ examples:
   - title: "Elderly Action Recognition - Challenge"
     path: "examples/elderly_action_recognitio.ipynb"
     description: "This notebook demonstrates the preparation of the GMDCSA24 dataset for the Elderly Action Recognition Challenge. It guides users through defining dataset paths, parsing action labels, categorizing activities, splitting videos into action-specific clips, and exporting the dataset in formats compatible with machine learning workflows. "
+  - title: "Finding gaps in driving evaluation sets with FiftyOne"
+    path: "examples/truckscenes_evaluation_review.ipynb"
+    description: "Use MAN TruckScenes to find missing weather and location combinations and compare two evaluation sets in FiftyOne."
 
 
 
